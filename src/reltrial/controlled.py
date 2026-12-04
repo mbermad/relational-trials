@@ -161,6 +161,10 @@ def summarize(data_root: str | Path, results_root: str | Path, out_dir: str | Pa
             B = load_seed_preds(preds, "study-outcome", base, split)
             if A is None or B is None:
                 continue
+            if A.shape[1] != len(y) or B.shape[1] != len(y):
+                print(f"  skip {name(mode, s)} {family}: predictions were made on other data "
+                      f"({A.shape[1]} / {B.shape[1]} rows vs {len(y)}); rerun those models")
+                continue
             r = compare(y, A, B, "roc_auc", n_boot=n_boot)
             auc_a = float(np.mean([compute_metrics(b.task.task_type.value, y, p)["roc_auc"] for p in A]))
             auc_b = float(np.mean([compute_metrics(b.task.task_type.value, y, p)["roc_auc"] for p in B]))
