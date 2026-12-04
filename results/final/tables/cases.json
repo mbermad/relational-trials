@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "helped",
+    "nct_id": "221470",
+    "asked_on": "2021-01-01",
+    "title": "Research Study Investigating How Well NNC0174-0833 Works in People Suffering From Overweight or Obesity.",
+    "phase": "Phase 2",
+    "lead_sponsor": "Novo Nordisk A/S",
+    "sponsor_record": {
+      "n": 122,
+      "met": 100
+    },
+    "conditions": "Obesity, Overweight",
+    "condition_record": {
+      "n": 146,
+      "met": 118
+    },
+    "outcome_met": true,
+    "p_without_history": 0.465,
+    "p_with_history": 0.901
+  },
+  {
+    "kind": "helped",
+    "nct_id": "222837",
+    "asked_on": "2021-01-01",
+    "title": "Efficacy and Safety of BMS-986165 Compared With Placebo in Participants With Active Psoriatic Arthritis (PsA)",
+    "phase": "Phase 2",
+    "lead_sponsor": "Bristol-Myers Squibb",
+    "sponsor_record": {
+      "n": 128,
+      "met": 84
+    },
+    "conditions": "Arthritis, Arthritis, Psoriatic",
+    "condition_record": {
+      "n": 289,
+      "met": 223
+    },
+    "outcome_met": true,
+    "p_without_history": 0.461,
+    "p_with_history": 0.876
+  },
+  {
+    "kind": "helped",
+    "nct_id": "226133",
+    "asked_on": "2021-01-01",
+    "title": "This Was a Dose-finding Study to Evaluate Efficacy and Safety of LOU064 in Patients With CSU Inadequately Controlled by H1-antihistamines",
+    "phase": "Phase 2",
+    "lead_sponsor": "Novartis Pharmaceuticals",
+    "sponsor_record": {
+      "n": 282,
+      "met": 175
+    },
+    "conditions": "Chronic Urticaria, Urticaria",
+    "condition_record": {
+      "n": 16,
+      "met": 15
+    },
+    "outcome_met": true,
+    "p_without_history": 0.456,
+    "p_with_history": 0.84
+  },
+  {
+    "kind": "hurt",
+    "nct_id": "223450",
+    "asked_on": "2021-01-01",
+    "title": "Dose Ranging Study To Assess Efficacy, Safety and Tolerability Of PF-06700841 Topical Cream In Psoriasis",
+    "phase": "Phase 2",
+    "lead_sponsor": "Pfizer",
+    "sponsor_record": {
+      "n": 432,
+      "met": 288
+    },
+    "conditions": "Psoriasis",
+    "condition_record": {
+      "n": 179,
+      "met": 150
+    },
+    "outcome_met": false,
+    "p_without_history": 0.498,
+    "p_with_history": 0.878
+  }
+]
