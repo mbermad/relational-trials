@@ -13,7 +13,9 @@
     "relgnn_hist",
     "blend_lgbm_agg__rdl_sage",
     "blend_lgbm_agg__rdl_sage_hist",
-    "blend_lgbm_agg_nohist__rdl_sage"
+    "blend_lgbm_agg_nohist__rdl_sage",
+    "rdl_sage_ghist",
+    "rdl_sage_hist_atstart"
   ],
-  "n_runs": 84
+  "n_runs": 90
 }

@@ -14,6 +14,8 @@
 | Blend: LightGBM + aggregates & GNN (GloVe text) | 0.700 ± 0.008 | 0.725 ± 0.036 | **0.107 ± 0.002** | **0.103 ± 0.004** | **34.960 ± 1.475** | 3 |
 | Blend: LightGBM + aggregates & GNN (GloVe text) + label history | **0.701 ± 0.007** | **0.726 ± 0.031** | 0.107 ± 0.002 | 0.103 ± 0.004 | 34.960 ± 1.475 | 3 |
 | Blend: LightGBM + aggregates, no label history & GNN (GloVe text) | 0.700 ± 0.010 | 0.717 ± 0.008 | 0.108 ± 0.001 | 0.105 ± 0.002 | 35.677 ± 0.774 | 3 |
+| GNN (GloVe text) + history in the graph | 0.645 ± 0.015 | 0.660 ± 0.049 | -- | -- | -- | 3 |
+| GNN (GloVe text) + label history (as of trial start) | 0.657 ± 0.004 | 0.671 ± 0.047 | -- | -- | -- | 3 |
 | *RelBench reference: LightGBM (trial table)* | -- | 0.689 | -- | 0.129 | -- | 1 |
 | *RelBench reference: GNN (GloVe text)* | -- | 0.669 | -- | 0.129 | -- | 1 |
 
