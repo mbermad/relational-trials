@@ -27,7 +27,7 @@ from reltrial import data as D  # noqa: E402
 def parse() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("command", choices=["explore", "lgbm", "rdl", "tables", "bootstrap", "ensemble",
-                                          "figures", "all"])
+                                          "figures", "cases", "all"])
     p.add_argument("--dataset", default=D.DEFAULT_DATASET)
     p.add_argument("--tasks", nargs="+", default=list(D.TASKS))
     p.add_argument("--seeds", nargs="+", type=int, default=[0, 1, 2])
@@ -140,6 +140,10 @@ def main() -> None:
             from reltrial import ensemble
 
             ensemble.run({t: bundle(t) for t in a.tasks}, results=a.results)
+        elif cmd == "cases":
+            from reltrial import cases
+
+            cases.run(bundle("study-outcome"), preds_root=preds, out_dir=f"{a.results}/tables")
         elif cmd == "figures":
             from reltrial import figures
 

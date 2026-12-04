@@ -65,7 +65,7 @@ python scripts/run.py rdl --text glove --history       # GNN + label history at 
 python scripts/run.py rdl --text glove --graph_history # GNN + label history in the graph
 python scripts/run.py rdl --arch relgnn --history      # RelGNN, official config
 python scripts/run.py ensemble && python scripts/run.py tables && python scripts/run.py bootstrap && python scripts/run.py figures
-pytest -q                                              # 35 tests on synthetic data
+pytest -q                                              # 36 tests on synthetic data
 ```
 
 Every command accepts `--dataset`, `--tasks`, `--seeds`, `--results`;
@@ -84,6 +84,7 @@ src/reltrial/
   significance.py  paired bootstrap for every comparison
   masking.py    deletion test: history masked at inference
   ensemble.py   LightGBM + GNN blend, weight picked on validation
+  cases.py      case studies: trials where history moved the GNN most
   controlled.py controlled synthetic experiment (hidden vs. visible sponsor quality)
   figures.py    accuracy-vs-cost and masking figures
   explore.py    schema summary, label statistics, figures

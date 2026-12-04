@@ -222,3 +222,29 @@ def test_history_as_of_start_only_sees_labels_known_at_trial_start(bundles):
     n_seed = Xs["test"]["sponsor_hist_n_sum"].to_numpy()
     n_start = Xt["test"]["sponsor_hist_n_sum"].to_numpy()
     assert (n_start <= n_seed + 1e-9).all() and (n_start < n_seed).any()
+
+
+def test_case_studies(bundles, tmp_path):
+    """Case studies read saved predictions and report only outcomes known at prediction time."""
+    import numpy as np
+    import pandas as pd
+
+    from reltrial import cases
+
+    b = bundles["study-outcome"]
+    n = len(b.test.df)
+    rng = np.random.default_rng(0)
+    for m in ("rdl_sage", "rdl_sage_hist"):
+        d = tmp_path / "preds" / "study-outcome" / m
+        d.mkdir(parents=True)
+        for k in (0, 1):
+            np.save(d / f"seed{k}_test.npy", rng.random(n))
+    out = cases.run(b, str(tmp_path / "preds"), str(tmp_path / "tables"), min_record=0)
+    assert [c["kind"] for c in out] == ["helped"] * 3 + ["hurt"]
+    assert len({c["nct_id"] for c in out}) == 4
+    for c in out:
+        t = pd.Timestamp(c["asked_on"])
+        hist = b.history_rows
+        known = hist[pd.to_datetime(hist[b.task.time_col]) + b.task.timedelta <= t]
+        assert c["sponsor_record"]["n"] <= len(known)
+    assert "History helped" in (tmp_path / "tables" / "cases.md").read_text()
