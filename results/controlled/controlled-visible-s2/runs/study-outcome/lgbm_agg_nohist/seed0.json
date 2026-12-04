@@ -1,0 +1,30 @@
+{
+  "task": "study-outcome",
+  "model": "lgbm_agg_nohist",
+  "seed": 0,
+  "task_type": "binary_classification",
+  "val": {
+    "roc_auc": 0.5397173246258206
+  },
+  "test": {
+    "roc_auc": 0.4901947770094017
+  },
+  "train_seconds": 0.6496985410003617,
+  "infer_seconds_per_1k": 0.0017616187787452353,
+  "peak_gpu_mem_mb": null,
+  "params": {
+    "num_leaves": 216,
+    "learning_rate": 0.03143566814877524,
+    "min_child_samples": 77,
+    "feature_fraction": 0.7646560800983853,
+    "bagging_fraction": 0.8928928503569038,
+    "lambda_l2": 0.04556416306286431,
+    "best_iteration": 10,
+    "n_features": 18,
+    "n_trials": 20,
+    "feature_seconds": 0.36113944399949105
+  },
+  "notes": "",
+  "timestamp": "2026-12-04 04:11:14",
+  "host": "5b3cd83f111e"
+}

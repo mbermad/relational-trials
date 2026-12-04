@@ -37,45 +37,13 @@ study-outcome,blend vs single model,blend_lgbm_agg_nohist__rdl_sage,rdl_sage,val
 study-outcome,blend vs single model,blend_lgbm_agg_nohist__rdl_sage,rdl_sage,test,roc_auc,3v3,0.053309602508687104,0.026934852301550155,0.07899629743449081,1.0
 study-outcome,history used at inference,lgbm_agg,lgbm_agg_masked,val,roc_auc,3v3,0.03222554306145631,0.011796750896433747,0.05193734052351145,0.9995
 study-outcome,history used at inference,lgbm_agg,lgbm_agg_masked,test,roc_auc,3v3,0.023634973101029688,0.0029766952366844625,0.04700615159311778,0.986
+study-outcome,history in the graph,rdl_sage_ghist,rdl_sage,val,roc_auc,3v3,0.0061562104905759085,-0.0049966510349253425,0.017620143504762636,0.8645
+study-outcome,history in the graph,rdl_sage_ghist,rdl_sage,test,roc_auc,3v3,-0.0032367553343907174,-0.015109351413828164,0.009265736187149624,0.317
+study-outcome,history in the graph vs at the head,rdl_sage_ghist,rdl_sage_hist,val,roc_auc,3v3,-0.025595777917759133,-0.048260129872099225,-0.0034216354319336144,0.0125
+study-outcome,history in the graph vs at the head,rdl_sage_ghist,rdl_sage_hist,test,roc_auc,3v3,-0.040423118989099116,-0.0676181141164919,-0.01421746808782923,0.0025
 study-outcome,history used at inference,rdl_sage_hist,rdl_sage_hist_masked,val,roc_auc,3v3,0.05233821332892519,0.026690648080883693,0.07693003970234638,1.0
 study-outcome,history used at inference,rdl_sage_hist,rdl_sage_hist_masked,test,roc_auc,3v3,0.040570427679504695,0.011538329076100019,0.06953943602158782,0.997
-study-adverse,label history,blend_lgbm_agg__rdl_sage_hist,blend_lgbm_agg__rdl_sage,val,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,label history,blend_lgbm_agg__rdl_sage_hist,blend_lgbm_agg__rdl_sage,test,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,label history,rdl_sage_hist,rdl_sage,val,nmae,3v3,-6.288633728254722e-05,-0.0011114403962714312,0.0010231056238503334,0.4525
-study-adverse,label history,rdl_sage_hist,rdl_sage,test,nmae,3v3,-0.0005112931348299765,-0.0018292003771548046,0.0007327349359850326,0.2015
-study-adverse,label history,rdl_sage_hist_tuned,rdl_sage_tuned,val,nmae,3v3,6.891808961109747e-05,-0.0008916293673426001,0.0010027637854331873,0.561
-study-adverse,label history,rdl_sage_hist_tuned,rdl_sage_tuned,test,nmae,3v3,-0.0009132725572233713,-0.002021143890818801,0.00021394990139880093,0.06
-study-adverse,label history,rdl_sage_notext_hist,rdl_sage_notext,val,nmae,3v3,-5.214911525411314e-05,-0.0012959663760333411,0.001226588722243818,0.4805
-study-adverse,label history,rdl_sage_notext_hist,rdl_sage_notext,test,nmae,3v3,0.001930290330184159,0.0006154056388312055,0.003280700278453633,0.997
-study-adverse,label history,relgnn_hist,relgnn,val,nmae,3v3,0.0006048937827386747,-0.0006593124543590595,0.0019372332102301924,0.814
-study-adverse,label history,relgnn_hist,relgnn,test,nmae,3v3,0.0009521590035416472,-0.00040371834282231997,0.0023349260086382357,0.9125
-study-adverse,label history,lgbm_agg,lgbm_agg_nohist,val,nmae,3v3,0.0010951101484709819,-0.0006925616763707659,0.0028776722409475947,0.8895
-study-adverse,label history,lgbm_agg,lgbm_agg_nohist,test,nmae,3v3,0.0021135709351189913,-0.0004543942798045406,0.004715768651441596,0.9505
-study-adverse,text,rdl_sage,rdl_sage_notext,val,nmae,3v3,0.005448408205826372,0.0032099448210501807,0.00771735192598792,1.0
-study-adverse,text,rdl_sage,rdl_sage_notext,test,nmae,3v3,0.008357973383361889,0.005467430486284349,0.011199822104393745,1.0
-study-adverse,tuning,rdl_sage_tuned,rdl_sage,val,nmae,3v3,-0.00018384864907536325,-0.0012611349902637563,0.0009474072789550142,0.376
-study-adverse,tuning,rdl_sage_tuned,rdl_sage,test,nmae,3v3,0.00013276381707183482,-0.0009741845878504012,0.0012060216505512958,0.5735
-study-adverse,RelGNN vs GraphSAGE,relgnn,rdl_sage,val,nmae,3v3,-0.003632292941239762,-0.005667767721707181,-0.001513637788097476,0.0
-study-adverse,RelGNN vs GraphSAGE,relgnn,rdl_sage,test,nmae,3v3,-0.005005976632104114,-0.007231231198484003,-0.002973816700030456,0.0
-study-adverse,RelGNN vs GraphSAGE (with history),relgnn_hist,rdl_sage_hist,val,nmae,3v3,-0.00296451282121854,-0.0047753696384473625,-0.0010046893791829372,0.001
-study-adverse,RelGNN vs GraphSAGE (with history),relgnn_hist,rdl_sage_hist,test,nmae,3v3,-0.0035425244937324907,-0.005911933520233229,-0.0014344561544389384,0.0005
-study-adverse,LightGBM vs best GNN,lgbm_agg,rdl_sage_hist,val,nmae,3v3,0.029681798720009964,0.019365779545045658,0.041019221003906065,1.0
-study-adverse,LightGBM vs best GNN,lgbm_agg,rdl_sage_hist,test,nmae,3v3,0.02769764897486328,0.016309940643866774,0.04022226693531857,1.0
-study-adverse,LightGBM (own row) vs GNN,lgbm_table,rdl_sage,val,nmae,3v3,0.024422782675744395,0.015008985820921727,0.034799500409331136,1.0
-study-adverse,LightGBM (own row) vs GNN,lgbm_table,rdl_sage,test,nmae,3v3,0.023968802493743557,0.012755344452069335,0.03538482676252631,1.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage,lgbm_agg,val,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage,lgbm_agg,test,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage,rdl_sage,val,nmae,3v3,0.029618912382727416,0.019426125917432514,0.04085943204224999,1.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage,rdl_sage,test,nmae,3v3,0.027186355840033302,0.01619206975082282,0.03959084421545741,1.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage_hist,lgbm_agg,val,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage_hist,lgbm_agg,test,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage_hist,rdl_sage_hist,val,nmae,3v3,0.029681798720009964,0.019365779545045658,0.041019221003906065,1.0
-study-adverse,blend vs single model,blend_lgbm_agg__rdl_sage_hist,rdl_sage_hist,test,nmae,3v3,0.02769764897486328,0.016309940643866774,0.04022226693531857,1.0
-study-adverse,blend vs single model,blend_lgbm_agg_nohist__rdl_sage,lgbm_agg_nohist,val,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,blend vs single model,blend_lgbm_agg_nohist__rdl_sage,lgbm_agg_nohist,test,nmae,3v3,-0.0,-0.0,0.0,0.0
-study-adverse,blend vs single model,blend_lgbm_agg_nohist__rdl_sage,rdl_sage,val,nmae,3v3,0.028523802234256435,0.018284326946476734,0.03984822304430651,1.0
-study-adverse,blend vs single model,blend_lgbm_agg_nohist__rdl_sage,rdl_sage,test,nmae,3v3,0.02507278490491431,0.01410815351965272,0.03766740006466662,1.0
-study-adverse,history used at inference,lgbm_agg,lgbm_agg_masked,val,nmae,3v3,0.008505449878871696,0.0059777305030860395,0.011163911850596758,1.0
-study-adverse,history used at inference,lgbm_agg,lgbm_agg_masked,test,nmae,3v3,0.007509474718511308,0.004380732207319257,0.010593415753672899,1.0
-study-adverse,history used at inference,rdl_sage_hist,rdl_sage_hist_masked,val,nmae,3v3,0.00012794818169659106,-0.00040069690676426825,0.0006682174474591987,0.677
-study-adverse,history used at inference,rdl_sage_hist,rdl_sage_hist_masked,test,nmae,3v3,0.0009764429878800218,0.0005330577917518738,0.001526900172288502,1.0
+study-outcome,history at seed time vs at trial start,rdl_sage_hist,rdl_sage_hist_atstart,val,roc_auc,3v3,0.013692877469966946,-0.0028167677950727164,0.03028891254485482,0.944
+study-outcome,history at seed time vs at trial start,rdl_sage_hist,rdl_sage_hist_atstart,test,roc_auc,3v3,0.029925861352253502,0.012654952867806699,0.04737955395501115,1.0
+study-outcome,"history at the head vs in the graph, same date",rdl_sage_hist_atstart,rdl_sage_ghist,val,roc_auc,3v3,0.011902900447792186,-0.01256099210632178,0.036246075511369956,0.838
+study-outcome,"history at the head vs in the graph, same date",rdl_sage_hist_atstart,rdl_sage_ghist,test,roc_auc,3v3,0.010497257636845614,-0.01898280690141772,0.04041427582188506,0.757

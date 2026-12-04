@@ -1,0 +1,96 @@
+{
+  "task": "study-outcome",
+  "model": "rdl_sage_notext_ghist_e20",
+  "seed": 0,
+  "task_type": "binary_classification",
+  "val": {
+    "roc_auc": 0.7243210633325919
+  },
+  "test": {
+    "roc_auc": 0.7157118631571187
+  },
+  "train_seconds": 24.07491347799987,
+  "infer_seconds_per_1k": 0.05186860697810398,
+  "peak_gpu_mem_mb": 119.96533203125,
+  "params": {
+    "epochs": 20,
+    "lr": 0.005,
+    "batch_size": 512,
+    "channels": 128,
+    "num_layers": 2,
+    "num_neighbors": 128,
+    "aggr": "sum",
+    "arch": "sage",
+    "model_layers": 2,
+    "num_heads": 1,
+    "simplified_mp": false,
+    "subgraph_type": "directional",
+    "dropout": 0.0,
+    "weight_decay": 0.0,
+    "patience": 4,
+    "best_val": 0.7243210633325919,
+    "max_steps_per_epoch": 2000,
+    "device": "cuda",
+    "label_history_features": 0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.719766942217317,
+        "val_roc_auc": 0.5211223069362965
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6927749392514673,
+        "val_roc_auc": 0.5402028050014401
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.6913234240053032,
+        "val_roc_auc": 0.6541689472723956
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.6456325676555148,
+        "val_roc_auc": 0.7146235311463043
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.6298205932984173,
+        "val_roc_auc": 0.7215595814572189
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.6172475984643013,
+        "val_roc_auc": 0.7234037606265284
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.6161812384165447,
+        "val_roc_auc": 0.7243210633325919
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.6120540618286505,
+        "val_roc_auc": 0.7231849318909237
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.6120885945860903,
+        "val_roc_auc": 0.7236707316839665
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.6102793342652106,
+        "val_roc_auc": 0.7215811907948597
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.6060267982614332,
+        "val_roc_auc": 0.7196792955465343
+      }
+    ]
+  },
+  "notes": "",
+  "timestamp": "2026-12-04 04:09:14",
+  "host": "5b3cd83f111e"
+}

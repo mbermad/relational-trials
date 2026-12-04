@@ -1,0 +1,86 @@
+{
+  "task": "study-outcome",
+  "model": "rdl_sage_notext_hist_e20",
+  "seed": 2,
+  "task_type": "binary_classification",
+  "val": {
+    "roc_auc": 0.7211625440700558
+  },
+  "test": {
+    "roc_auc": 0.7197143489114293
+  },
+  "train_seconds": 19.31652941099992,
+  "infer_seconds_per_1k": 0.05036744843505555,
+  "peak_gpu_mem_mb": 114.94775390625,
+  "params": {
+    "epochs": 20,
+    "lr": 0.005,
+    "batch_size": 512,
+    "channels": 128,
+    "num_layers": 2,
+    "num_neighbors": 128,
+    "aggr": "sum",
+    "arch": "sage",
+    "model_layers": 2,
+    "num_heads": 1,
+    "simplified_mp": false,
+    "subgraph_type": "directional",
+    "dropout": 0.0,
+    "weight_decay": 0.0,
+    "patience": 4,
+    "best_val": 0.7211625440700558,
+    "max_steps_per_epoch": 2000,
+    "device": "cuda",
+    "label_history_features": 6,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6634936801693248,
+        "val_roc_auc": 0.7106015957538472
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6340763340898552,
+        "val_roc_auc": 0.7122629161609672
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.6319697868659033,
+        "val_roc_auc": 0.7207797305507071
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.6301235797890731,
+        "val_roc_auc": 0.71991426290139
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.6290605392327404,
+        "val_roc_auc": 0.7211625440700558
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.626447349284219,
+        "val_roc_auc": 0.7208968039242558
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.6273332402753004,
+        "val_roc_auc": 0.7198780193920555
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.6258575144944212,
+        "val_roc_auc": 0.7199935883180468
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.6252151667302341,
+        "val_roc_auc": 0.7199584389523902
+      }
+    ]
+  },
+  "notes": "",
+  "timestamp": "2026-12-04 03:46:33",
+  "host": "5b3cd83f111e"
+}

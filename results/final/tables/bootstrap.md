@@ -38,47 +38,15 @@
 | study-outcome | blend vs single model | Blend: LightGBM + aggregates, no label history & GNN (GloVe text) | GNN (GloVe text) | test | +0.053 | [+0.027, +0.079] | 1.000 |
 | study-outcome | history used at inference | LightGBM + aggregates | LightGBM + aggregates, history masked at inference | val | +0.032 | [+0.012, +0.052] | 1.000 |
 | study-outcome | history used at inference | LightGBM + aggregates | LightGBM + aggregates, history masked at inference | test | +0.024 | [+0.003, +0.047] | 0.986 |
+| study-outcome | history in the graph | GNN (GloVe text) + history in the graph | GNN (GloVe text) | val | +0.006 | [-0.005, +0.018] | 0.865 |
+| study-outcome | history in the graph | GNN (GloVe text) + history in the graph | GNN (GloVe text) | test | -0.003 | [-0.015, +0.009] | 0.317 |
+| study-outcome | history in the graph vs at the head | GNN (GloVe text) + history in the graph | GNN (GloVe text) + label history | val | -0.026 | [-0.048, -0.003] | 0.013 |
+| study-outcome | history in the graph vs at the head | GNN (GloVe text) + history in the graph | GNN (GloVe text) + label history | test | -0.040 | [-0.068, -0.014] | 0.003 |
 | study-outcome | history used at inference | GNN (GloVe text) + label history | GNN (GloVe text) + label history, history masked at inference | val | +0.052 | [+0.027, +0.077] | 1.000 |
 | study-outcome | history used at inference | GNN (GloVe text) + label history | GNN (GloVe text) + label history, history masked at inference | test | +0.041 | [+0.012, +0.070] | 0.997 |
-| study-adverse | label history | Blend: LightGBM + aggregates & GNN (GloVe text) + label history | Blend: LightGBM + aggregates & GNN (GloVe text) | val | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | label history | Blend: LightGBM + aggregates & GNN (GloVe text) + label history | Blend: LightGBM + aggregates & GNN (GloVe text) | test | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | label history | GNN (GloVe text) + label history | GNN (GloVe text) | val | -0.000 | [-0.001, +0.001] | 0.453 |
-| study-adverse | label history | GNN (GloVe text) + label history | GNN (GloVe text) | test | -0.001 | [-0.002, +0.001] | 0.202 |
-| study-adverse | label history | GNN (GloVe text) + label history, tuned | GNN (GloVe text), tuned | val | +0.000 | [-0.001, +0.001] | 0.561 |
-| study-adverse | label history | GNN (GloVe text) + label history, tuned | GNN (GloVe text), tuned | test | -0.001 | [-0.002, +0.000] | 0.060 |
-| study-adverse | label history | GNN, no text + label history | GNN, no text | val | -0.000 | [-0.001, +0.001] | 0.480 |
-| study-adverse | label history | GNN, no text + label history | GNN, no text | test | +0.002 | [+0.001, +0.003] | 0.997 |
-| study-adverse | label history | RelGNN (GloVe text) + label history | RelGNN (GloVe text) | val | +0.001 | [-0.001, +0.002] | 0.814 |
-| study-adverse | label history | RelGNN (GloVe text) + label history | RelGNN (GloVe text) | test | +0.001 | [-0.000, +0.002] | 0.912 |
-| study-adverse | label history | LightGBM + aggregates | LightGBM + aggregates, no label history | val | +0.001 | [-0.001, +0.003] | 0.889 |
-| study-adverse | label history | LightGBM + aggregates | LightGBM + aggregates, no label history | test | +0.002 | [-0.000, +0.005] | 0.951 |
-| study-adverse | text | GNN (GloVe text) | GNN, no text | val | +0.005 | [+0.003, +0.008] | 1.000 |
-| study-adverse | text | GNN (GloVe text) | GNN, no text | test | +0.008 | [+0.005, +0.011] | 1.000 |
-| study-adverse | tuning | GNN (GloVe text), tuned | GNN (GloVe text) | val | -0.000 | [-0.001, +0.001] | 0.376 |
-| study-adverse | tuning | GNN (GloVe text), tuned | GNN (GloVe text) | test | +0.000 | [-0.001, +0.001] | 0.574 |
-| study-adverse | RelGNN vs GraphSAGE | RelGNN (GloVe text) | GNN (GloVe text) | val | -0.004 | [-0.006, -0.002] | 0.000 |
-| study-adverse | RelGNN vs GraphSAGE | RelGNN (GloVe text) | GNN (GloVe text) | test | -0.005 | [-0.007, -0.003] | 0.000 |
-| study-adverse | RelGNN vs GraphSAGE (with history) | RelGNN (GloVe text) + label history | GNN (GloVe text) + label history | val | -0.003 | [-0.005, -0.001] | 0.001 |
-| study-adverse | RelGNN vs GraphSAGE (with history) | RelGNN (GloVe text) + label history | GNN (GloVe text) + label history | test | -0.004 | [-0.006, -0.001] | 0.001 |
-| study-adverse | LightGBM vs best GNN | LightGBM + aggregates | GNN (GloVe text) + label history | val | +0.030 | [+0.019, +0.041] | 1.000 |
-| study-adverse | LightGBM vs best GNN | LightGBM + aggregates | GNN (GloVe text) + label history | test | +0.028 | [+0.016, +0.040] | 1.000 |
-| study-adverse | LightGBM (own row) vs GNN | LightGBM (trial table) | GNN (GloVe text) | val | +0.024 | [+0.015, +0.035] | 1.000 |
-| study-adverse | LightGBM (own row) vs GNN | LightGBM (trial table) | GNN (GloVe text) | test | +0.024 | [+0.013, +0.035] | 1.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) | LightGBM + aggregates | val | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) | LightGBM + aggregates | test | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) | GNN (GloVe text) | val | +0.030 | [+0.019, +0.041] | 1.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) | GNN (GloVe text) | test | +0.027 | [+0.016, +0.040] | 1.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) + label history | LightGBM + aggregates | val | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) + label history | LightGBM + aggregates | test | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) + label history | GNN (GloVe text) + label history | val | +0.030 | [+0.019, +0.041] | 1.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates & GNN (GloVe text) + label history | GNN (GloVe text) + label history | test | +0.028 | [+0.016, +0.040] | 1.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates, no label history & GNN (GloVe text) | LightGBM + aggregates, no label history | val | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates, no label history & GNN (GloVe text) | LightGBM + aggregates, no label history | test | -0.000 | [-0.000, +0.000] | 0.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates, no label history & GNN (GloVe text) | GNN (GloVe text) | val | +0.029 | [+0.018, +0.040] | 1.000 |
-| study-adverse | blend vs single model | Blend: LightGBM + aggregates, no label history & GNN (GloVe text) | GNN (GloVe text) | test | +0.025 | [+0.014, +0.038] | 1.000 |
-| study-adverse | history used at inference | LightGBM + aggregates | LightGBM + aggregates, history masked at inference | val | +0.009 | [+0.006, +0.011] | 1.000 |
-| study-adverse | history used at inference | LightGBM + aggregates | LightGBM + aggregates, history masked at inference | test | +0.008 | [+0.004, +0.011] | 1.000 |
-| study-adverse | history used at inference | GNN (GloVe text) + label history | GNN (GloVe text) + label history, history masked at inference | val | +0.000 | [-0.000, +0.001] | 0.677 |
-| study-adverse | history used at inference | GNN (GloVe text) + label history | GNN (GloVe text) + label history, history masked at inference | test | +0.001 | [+0.001, +0.002] | 1.000 |
+| study-outcome | history at seed time vs at trial start | GNN (GloVe text) + label history | GNN (GloVe text) + label history (as of trial start) | val | +0.014 | [-0.003, +0.030] | 0.944 |
+| study-outcome | history at seed time vs at trial start | GNN (GloVe text) + label history | GNN (GloVe text) + label history (as of trial start) | test | +0.030 | [+0.013, +0.047] | 1.000 |
+| study-outcome | history at the head vs in the graph, same date | GNN (GloVe text) + label history (as of trial start) | GNN (GloVe text) + history in the graph | val | +0.012 | [-0.013, +0.036] | 0.838 |
+| study-outcome | history at the head vs in the graph, same date | GNN (GloVe text) + label history (as of trial start) | GNN (GloVe text) + history in the graph | test | +0.010 | [-0.019, +0.040] | 0.757 |
 
 Paired bootstrap over rows (2000 resamples), metrics averaged over seeds. AUROC difference for classification; NMAE difference (sign flipped) for regression.

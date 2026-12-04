@@ -135,8 +135,8 @@ def build_all(root: str | Path, modes: Sequence[str] = MODES,
     return [build(Path(root) / name(m, s), m, s, **kw) for m, s in itertools.product(modes, strengths)]
 
 
-PAIRS = {"GNN": ("rdl_sage_notext_hist", "rdl_sage_notext"),
-         "GNN, history in graph": ("rdl_sage_notext_ghist", "rdl_sage_notext"),
+PAIRS = {"GNN": ("rdl_sage_notext_hist_e20", "rdl_sage_notext_e20"),
+         "GNN, history in graph": ("rdl_sage_notext_ghist_e20", "rdl_sage_notext_e20"),
          "LightGBM": ("lgbm_agg", "lgbm_agg_nohist")}
 
 
@@ -205,7 +205,7 @@ def plot(df: pd.DataFrame, out: str | Path) -> None:
     for ax, mode in zip(axes, MODES):
         d = df[df["mode"] == mode]
         ax.axhline(0, color="#bdbdbd", lw=1)
-        for fam in ("GNN", "GNN, history in graph", "LightGBM"):
+        for fam in ("GNN", "LightGBM"):  # the in-graph GNN tracks the GNN line: see the table
             g = d[d["model"] == fam].sort_values("strength")
             if g.empty:
                 continue
@@ -224,7 +224,7 @@ def plot(df: pd.DataFrame, out: str | Path) -> None:
         ax.tick_params(colors=INK2, labelsize=7)
         ax.set_xlim(-0.15, max(STRENGTHS) + 0.45)
     axes[0].set_ylabel("Test AUROC gain from label history", fontsize=8, color=INK2)
-    fig.suptitle("Gain from label history as the sponsor signal grows",
+    fig.suptitle("Label history helps the GNN only when the signal is outside the graph",
                  x=0.01, ha="left", fontsize=11, color=INK)
     fig.tight_layout()
     Path(out).parent.mkdir(parents=True, exist_ok=True)
